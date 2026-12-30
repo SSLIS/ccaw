@@ -18,7 +18,7 @@ In academic writing, it is important that you present yourself as a critical and
 
 ## Keep your audience in mind
 
-When you compose an academic text, always keep your audience in mind. When you are writing an academic paper, for example, try to write it for a specific publication venue (e.g., a specific journal). Look at how the venue presents itself. Is it a highly specialised journal? In that case, there may be a lot of terminology you can use without further explanation. Is your topic or approach regularly discussed in the journal? If not, try to figure out how to present it to the journal’s audience. For highly interdisciplinary journals, you will likely need more space to explain the methods, concepts, and abbreviations you use. When you write, always think: what does the reader need to know to really understand (and hopefully support) the case I am making?
+When you compose an academic text, always keep your audience in mind. When you are writing an academic paper, for example, try to write it for a specific publication venue (e.g., a specific journal). Look at how the venue presents itself. Is it a highly specialised journal? In that case, there may be a lot of terminology you can use without further explanation. Is your topic or approach regularly discussed in the journal? If not, try to figure out how to present it to the journal’s audience. For highly interdisciplinary journals, you will likely need more space to explain the methods, concepts, and abbreviations you use. When you write, always ask yourself: what does the reader need to know to really understand (and hopefully support) the case I am making?
 
 ## Do not use contractions
 
